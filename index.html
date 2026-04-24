@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>😳 Cute Question Game</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe4ec, #e0f7ff);
+    font-family: Arial;
+    overflow: hidden;
+  }
+
+  .card {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+    width: 320px;
+  }
+
+  h2 {
+    color: #ff4d88;
+  }
+
+  button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    position: absolute;
+  }
+
+  #yes {
+    left: 60px;
+    bottom: 30px;
+    background: #ff4d88;
+    color: white;
+  }
+
+  #no {
+    right: 60px;
+    bottom: 30px;
+    background: #ddd;
+  }
+
+  #result {
+    margin-top: 120px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h2>Hey 😳</h2>
+  <p>Do you hate your ex?</p>
+
+  <button id="yes" onclick="sayYes()">Yes 😈</button>
+  <button id="no">No 🙂</button>
+
+  <div id="result"></div>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", () => {
+  const x = Math.random() * 200 - 100;
+  const y = Math.random() * 200 - 100;
+
+  noBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+
+function sayYes() {
+  document.getElementById("result").innerText =
+    "Ooo spicy answer 😏 noted...";
+}
+</script>
+
+</body>
+</html>
